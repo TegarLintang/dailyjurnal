@@ -494,7 +494,7 @@ $total_articles = mysqli_fetch_assoc($result_total)['total'];
 
     <footer class="bg-dark text-white text-center py-4 mt-5">
         <div class="container">
-            <p class="mb-0">&copy; 2025 BlogKu - Tegar Lintang</p>
+            <p class="mb-0">&copy; 2025 BlogKu - Tegar Lintang Wahyudi</p>
         </div>
     </footer>
 
