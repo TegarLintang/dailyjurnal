@@ -263,45 +263,49 @@ $total_articles = mysqli_fetch_assoc($result_total)['total'];
 <body class="bg-light">
     
     <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
-        <div class="container">
-            <a class="navbar-brand fw-bold" href="index.php">BlogKu</a>
-            
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav me-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#artikel">Artikel</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#tentang">Tentang</a>
-                    </li>
-                </ul>
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.php">BlogKu</a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#artikel">Artikel</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#tentang">Tentang</a>
+                </li>
+            </ul>
 
-                <div class="d-flex align-items-center gap-3">
-                    <?php if ($isLoggedIn): ?>
-                        <a href="admin.php" class="admin-btn">
-                            <i class="bi bi-speedometer2"></i> Dashboard
-                        </a>
-                        <a href="logout.php" class="login-btn">
-                            <i class="bi bi-box-arrow-right"></i> Logout
-                        </a>
-                    <?php else: ?>
-                        <a href="login.php" class="login-btn">
-                            <i class="bi bi-person-circle"></i> Admin
-                        </a>
-                    <?php endif; ?>
-                    
-                    <div class="d-flex gap-2">
-                        <button id="lightThemeBtn" class="theme-btn">
-                            <i class="bi bi-sun-fill"></i>
-                        </button>
-                        <button id="darkThemeBtn" class="theme-btn">
-                            <i class="bi bi-moon-fill"></i>
-                        </button>
-                    </div>
+            <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-3 mt-3 mt-lg-0">
+                <?php if ($isLoggedIn): ?>
+                    <a href="admin.php" class="admin-btn justify-content-center">
+                        <i class="bi bi-speedometer2"></i> Dashboard
+                    </a>
+                    <a href="logout.php" class="login-btn justify-content-center">
+                        <i class="bi bi-box-arrow-right"></i> Logout
+                    </a>
+                <?php else: ?>
+                    <a href="login.php" class="login-btn justify-content-center">
+                        <i class="bi bi-person-circle"></i> Admin
+                    </a>
+                <?php endif; ?>
+                
+                <div class="d-flex gap-2 justify-content-center">
+                    <button id="lightThemeBtn" class="theme-btn flex-fill justify-content-center">
+                        <i class="bi bi-sun-fill"></i>
+                    </button>
+                    <button id="darkThemeBtn" class="theme-btn flex-fill justify-content-center">
+                        <i class="bi bi-moon-fill"></i>
+                    </button>
                 </div>
             </div>
         </div>
-    </nav>
+    </div>
+</nav>
 
     <header class="text-white text-center py-5">
         <div class="container">
